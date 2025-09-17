@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css">
+    <title>BellaVitaluxury</title>
+</head>
+<body class=" text-center">
+    
+   
+     <nav class="w-full h-14 bg-white flex justify-between px-4 items-center md:px-4 ">
+        <div class="text-2xl text-black font-bold">BellaVita</div>
+            <ul class="md:flex hidden text-black font-semibold">
+                <a href="#"><li class="mx-[10px] cursor-pointer hover:text-blue-700">Home</li></a>
+                <a href="#"><li class="mx-[10px] cursor-pointer hover:text-blue-700">About Us</li></a>
+                <a href="#"><li class="mx-[10px] cursor-pointer hover:text-blue-700">Contact Us</li></a>
+            </ul>
+            <a href="#"><div class="hidden md:block px-2 py-2 bg-indigo-700 text-white rounded font-bold cursor-pointer hover:bg-gray-500 hover:text-black">Login</div></a>
+            <div class="md:hidden">
+                <a class="text-5xl" href="#">&#8801;</a>
+            </div>
+    </nav>
+   
+
+    <header class="w-full h-auto">
+      <div class="max-w-full mx-auto h-full">
+       <div id="carousel" class="relative">
+        <img id="carousel-image" src="https://bellavitaluxury.co.in/cdn/shop/files/1920-720_8af70e11-34be-4c94-b987-2299d747a5ee.jpg?v=1739253653&width=1920" class="w-full h-auto object-cover rounded-lg" alt="Image 1">
+        <button onclick="prevImage()" class="absolute left-0 top-1/2 -translate-y-1/2 bg-gray-700 text-white px-3 py-1 rounded-l">Prev</button>
+        <button onclick="nextImage()" class="absolute right-0 top-1/2 -translate-y-1/2 bg-gray-700 text-white px-3 py-1 rounded-r">Next</button>
+       </div>
+      </div>
+    </header>
+    <div>
+        <div class="w-full h-auto flex flex-wrap flex-col items-center">
+            <p class="text-black font-bold text-2xl md:text-3xl text-center items-center mt-4">BESTSELLERS</p>
+            <p class="h-1 w-36 border-b-4 border-yellow-400 rounded-2xl md:mt-4 mb-12"></p> 
+        </div>
+        <div class="w-full flex flex-wrap justify-evenly">
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden w-72 transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+    
+               <div class="relative">
+                <img src="https://bellavitaluxury.co.in/cdn/shop/files/1_08827918-145f-4914-b563-d2aeebead9bf.jpg?v=1714557934&width=400" alt="Perfume"
+                class="w-full h-64 object-contain bg-gray-50 p-6 transition duration-300 hover:scale-105">
+
+                <span class="absolute top-3 left-3 bg-orange-400 text-white text-xs font-bold px-3 py-1 rounded-md">
+                   BESTSELLER
+                </span>
+               <span class="absolute bottom-3 left-3 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-md">
+                43% OFF
+               </span>
+              </div>
+             <div class="p-4">
+               <p class="text-xs text-gray-500 uppercase tracking-wide">Perfume</p>
+               <h3 class="text-lg font-semibold text-gray-800 mt-1">WHITE OUD Unisex Perfume</h3>
+               <div class="flex items-center mt-2 space-x-1">
+                 <span class="text-yellow-500 text-sm">★</span>
+                 <span class="text-sm font-medium text-gray-700">4.6</span>
+                 <span class="text-blue-500 text-sm">✔</span>
+                 <span class="text-sm text-gray-500">(1.1K Reviews)</span>
+                </div>
+                 <div class="mt-3">
+                 <span class="text-lg font-bold text-gray-900">₹575.00</span>
+                 <span class="text-sm text-gray-400 line-through ml-2">₹999.00</span>
+                </div>
+                <a href=""><button class="mt-4 w-full bg-black text-white py-2 rounded-lg font-semibold tracking-wide transition duration-300 hover:bg-gray-800">
+                  ADD TO CART
+                </button></a>
+              </div>
+           </div>
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden w-72 transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+    
+    
+    <div class="relative">
+      <img src="https://bellavitaluxury.co.in/cdn/shop/files/front_1.jpg?v=1736920090&width=400" alt="Perfume"
+           class="w-full h-64 object-contain bg-gray-50 p-6 transition duration-300 hover:scale-105">
+      
+      
+      <span class="absolute top-3 left-3 bg-orange-400 text-white text-xs font-bold px-3 py-1 rounded-md">
+        BESTSELLER
+      </span>
+      
+      
+      <span class="absolute bottom-3 left-3 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-md">
+        45% OFF
+      </span>
+    </div>
+
+    
+    <div class="p-4">
+      <p class="text-xs text-gray-500 uppercase tracking-wide">Perfume</p>
+      <h3 class="text-lg font-semibold text-gray-800 mt-1">Luxury Perfumes Gift Set For Men</h3>
+
+      
+      <div class="flex items-center mt-2 space-x-1">
+        <span class="text-yellow-500 text-sm">★</span>
+        <span class="text-sm font-medium text-gray-700">4.5</span>
+        <span class="text-blue-500 text-sm">✔</span>
+        <span class="text-sm text-gray-500">(1.4K Reviews)</span>
+      </div>
+
+      
+      <div class="mt-3">
+        <span class="text-lg font-bold text-gray-900">₹549.00</span>
+        <span class="text-sm text-gray-400 line-through ml-2">₹849.00</span>
+      </div>
+
+      
+      <a href=""><button class="mt-4 w-full bg-black text-white py-2 rounded-lg font-semibold tracking-wide transition duration-300 hover:bg-gray-800">
+        ADD TO CART
+      </button></a>
+    </div>
+  </div>
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden w-72 transform transition duration-300 hover:scale-105 hover:shadow-2xl">
+    
+    
+    <div class="relative">
+      <img src="https://bellavitaluxury.co.in/cdn/shop/files/1_402bde70-7bac-4e1f-a698-a374f6d5f12a.jpg?v=1714555988&width=400" alt="Perfume"
+           class="w-full h-64 object-contain bg-gray-50 p-6 transition duration-300 hover:scale-105">
+      
+      
+      <span class="absolute top-3 left-3 bg-orange-400 text-white text-xs font-bold px-3 py-1 rounded-md">
+        BESTSELLER
+      </span>
+      
+      
+      <span class="absolute bottom-3 left-3 bg-green-500 text-white text-xs font-bold px-3 py-1 rounded-md">
+        36% OFF
+      </span>
+    </div>
+
+    
+    <div class="p-4">
+      <p class="text-xs text-gray-500 uppercase tracking-wide">Perfume</p>
+      <h3 class="text-lg font-semibold text-gray-800 mt-1">CEO Man perfume - 100ml</h3>
+
+      
+      <div class="flex items-center mt-2 space-x-1">
+        <span class="text-yellow-500 text-sm">★</span>
+        <span class="text-sm font-medium text-gray-700">4.6</span>
+        <span class="text-blue-500 text-sm">✔</span>
+        <span class="text-sm text-gray-500">(916 Reviews)</span>
+      </div>
+
+      
+      <div class="mt-3">
+        <span class="text-lg font-bold text-gray-900">₹499.00</span>
+        <span class="text-sm text-gray-400 line-through ml-2">₹899.00</span>
+      </div>
+
+      
+      <button class="mt-4 w-full bg-black text-white py-2 rounded-lg font-semibold tracking-wide transition duration-300 hover:bg-gray-800">
+        ADD TO CART
+      </button>
+    </div>
+  </div>
+        </div>
+    </div>
+
+    <section class="w-full max-w-full bg-gradient-to-b from-gray-700 to-gray-800 text-white rounded-xl shadow-lg overflow-hidden">
+    <div class="flex flex-col md:flex-row items-center justify-between p-8 mt-12">
+      
+      
+      <div class="md:w-1/2 text-center md:text-left">
+        <p class="text-xl font-medium">Buy Any</p>
+        <h2 class="text-5xl font-extrabold mt-2">
+          3 for 1298
+        </h2>
+        <p class="text-lg mt-2">Only</p>
+      </div>
+      
+
+
+      <div class="w-full flex justify-center gap-6 mt-20 md:mt-0">
+        <img src="https://bellavitaluxury.co.in/cdn/shop/files/1920-720_1_67edd070-2a33-4e26-ba74-30fe2654da3e.webp?v=1756727465&width=1920"
+             alt="Oud Perfume"
+             class="w-full  transform transition duration-300 hover:scale-105">
+      </div>
+
+    </div>
+  </section>
+    </div>
+    <div class="section--padding">
+        <div class="multicolumn page-width ">
+         <div class="title-wrapper center mobile-center center">
+           <h2 class="title h2 font-bold  text-3xl mt-10">LUXURY CATEGORIES</h2>
+         </div>
+     <div class="flex justify-between mt-4">
+
+           <slider-component class="slider-mobile-gutter center mobile-center ">
+            <ul id="Slider-template--17464650596396__multicolumn_jWMJy7" class="multicolumn-list flex flex-row space-x-6 justify-center pl-40 items-center gap-2" role="list"><li id="Slide-template--17464650596396__multicolumn_jWMJy7-1" class="multicolumn-list__item flex flex-col items-center">
+            <div class="multicolumn-card"><use-animate data-animate="zoom-fade" class="media-wrapper multicolumn-card__image-wrapper multicolumn-card__image-wrapper--full-width global-corner-radius" animate="">
+            
+              <div class="">
+                <div class="image-animate media media--adapt img--hover-effect" style="--image-ratio-percent: 100.0%;">
+                <img class="transform transition duration-300 hover:scale-105 hover:shadow-2xl" src="//bellavitaluxury.co.in/cdn/shop/files/intense_1_1.jpg?v=1710762538&amp;width=800" alt="" srcset="//bellavitaluxury.co.in/cdn/shop/files/intense_1_1.jpg?v=1710762538&amp;width=300 300w, //bellavitaluxury.co.in/cdn/shop/files/intense_1_1.jpg?v=1710762538&amp;width=400 400w, //bellavitaluxury.co.in/cdn/shop/files/intense_1_1.jpg?v=1710762538&amp;width=500 500w, //bellavitaluxury.co.in/cdn/shop/files/intense_1_1.jpg?v=1710762538&amp;width=600 600w, //bellavitaluxury.co.in/cdn/shop/files/intense_1_1.jpg?v=1710762538&amp;width=750 750w, //bellavitaluxury.co.in/cdn/shop/files/intense_1_1.jpg?v=1710762538&amp;width=800 800w" width="200" height="250" loading="lazy" fetchpriority="low" sizes=" flex-col 
+                  (min-width: 1200px) calc((1200px - 220px) * 1 /  5),
+                  (min-width: 990px) calc((100vw - 220px) * 1 / 5),
+                  (min-width: 750px) calc((100vw - 130px) * 1 / 2),
+                  calc((100vw - 45px) * 1 / 2)
+                  " is="lazy-image" class="multicolumn-card__image loaded">
+                    
+               </div><a href="/collections/premium-fragrances" aria-label="Bella Vita Luxury" class="full-unstyled-link">&nbsp;</a></use-animate><div class="multicolumn-card__info"><p class="multicolumn-card__title h4"><a href="/collections/premium-fragrances" class="link">LUXURY PERFUMES</a></p></div></div>
+              </div>
+               </li><li id="Slide-template--17464650596396__multicolumn_jWMJy7-2" class="multicolumn-list__item grid__item center block-column_bzB7m7">
+              <div class="multicolumn-card"><use-animate data-animate="zoom-fade" class="media-wrapper multicolumn-card__image-wrapper multicolumn-card__image-wrapper--full-width global-corner-radius" animate="">
+                <div class="image-animate media media--adapt img--hover-effect" style="--image-ratio-percent: 100.0%;">
+                  <img class="transform transition duration-300 hover:scale-105 hover:shadow-2xl" src="//bellavitaluxury.co.in/cdn/shop/files/3_833ef840-04a1-4ed8-91fb-5ffb379169f7.jpg?v=1713962912&amp;width=800" alt="" srcset="//bellavitaluxury.co.in/cdn/shop/files/3_833ef840-04a1-4ed8-91fb-5ffb379169f7.jpg?v=1713962912&amp;width=300 300w, //bellavitaluxury.co.in/cdn/shop/files/3_833ef840-04a1-4ed8-91fb-5ffb379169f7.jpg?v=1713962912&amp;width=400 400w, //bellavitaluxury.co.in/cdn/shop/files/3_833ef840-04a1-4ed8-91fb-5ffb379169f7.jpg?v=1713962912&amp;width=500 500w, //bellavitaluxury.co.in/cdn/shop/files/3_833ef840-04a1-4ed8-91fb-5ffb379169f7.jpg?v=1713962912&amp;width=600 600w, //bellavitaluxury.co.in/cdn/shop/files/3_833ef840-04a1-4ed8-91fb-5ffb379169f7.jpg?v=1713962912&amp;width=750 750w, //bellavitaluxury.co.in/cdn/shop/files/3_833ef840-04a1-4ed8-91fb-5ffb379169f7.jpg?v=1713962912&amp;width=800 800w" width="200" height="250" loading="lazy" fetchpriority="low" sizes="
+                      (min-width: 1200px) calc((1200px - 220px) * 1 /  5),
+                      (min-width: 990px) calc((100vw - 220px) * 1 / 5),
+                      (min-width: 750px) calc((100vw - 130px) * 1 / 2),
+                      calc((100vw - 45px) * 1 / 2)
+                    " is="lazy-image" class="multicolumn-card__image loaded">
+                </div><a href="/collections/shower-gel" aria-label="Bella Vita Luxury" class="full-unstyled-link">&nbsp;</a></use-animate><div class="multicolumn-card__info"><p class="multicolumn-card__title h4"><a href="/collections/shower-gel" class="link">BODY WASHES</a></p></div></div>
+                  </li><li id="Slide-template--17464650596396__multicolumn_jWMJy7-3" class="multicolumn-list__item grid__item center block-column_QL4DnJ">
+                 <div class="multicolumn-card"><use-animate data-animate="zoom-fade" class="media-wrapper multicolumn-card__image-wrapper multicolumn-card__image-wrapper--full-width global-corner-radius" animate="">
+                  <div class="image-animate media media--adapt img--hover-effect" style="--image-ratio-percent: 100.0%;">
+                    <img class="transform transition duration-300 hover:scale-105 hover:shadow-2xl" src="//bellavitaluxury.co.in/cdn/shop/files/lotion-new_a1753ce7-348c-4b78-8eac-9ae1ebd694dd.jpg?v=1713962842&amp;width=800" alt="" srcset="//bellavitaluxury.co.in/cdn/shop/files/lotion-new_a1753ce7-348c-4b78-8eac-9ae1ebd694dd.jpg?v=1713962842&amp;width=300 300w, //bellavitaluxury.co.in/cdn/shop/files/lotion-new_a1753ce7-348c-4b78-8eac-9ae1ebd694dd.jpg?v=1713962842&amp;width=400 400w, //bellavitaluxury.co.in/cdn/shop/files/lotion-new_a1753ce7-348c-4b78-8eac-9ae1ebd694dd.jpg?v=1713962842&amp;width=500 500w, //bellavitaluxury.co.in/cdn/shop/files/lotion-new_a1753ce7-348c-4b78-8eac-9ae1ebd694dd.jpg?v=1713962842&amp;width=600 600w, //bellavitaluxury.co.in/cdn/shop/files/lotion-new_a1753ce7-348c-4b78-8eac-9ae1ebd694dd.jpg?v=1713962842&amp;width=750 750w, //bellavitaluxury.co.in/cdn/shop/files/lotion-new_a1753ce7-348c-4b78-8eac-9ae1ebd694dd.jpg?v=1713962842&amp;width=800 800w" width="200" height="250" loading="lazy" fetchpriority="low" sizes="
+                      (min-width: 1200px) calc((1200px - 220px) * 1 /  5),
+                      (min-width: 990px) calc((100vw - 220px) * 1 / 5),
+                      (min-width: 750px) calc((100vw - 130px) * 1 / 2),
+                      calc((100vw - 45px) * 1 / 2)
+                    " is="lazy-image" class="multicolumn-card__image loaded">
+                  </div><a href="/collections/bodylotion" aria-label="Bella Vita Luxury" class="full-unstyled-link">&nbsp;</a></use-animate><div class="multicolumn-card__info"><p class="multicolumn-card__title h4"><a href="/collections/bodylotion" class="link">BODY LOTIONS</a></p></div></div>
+                    </li><li id="Slide-template--17464650596396__multicolumn_jWMJy7-4" class="multicolumn-list__item grid__item center block-column_jkRf4p">
+                  <div class="multicolumn-card"><use-animate data-animate="zoom-fade" class="media-wrapper multicolumn-card__image-wrapper multicolumn-card__image-wrapper--full-width global-corner-radius" animate="">
+                   <div class="image-animate media media--adapt img--hover-effect" style="--image-ratio-percent: 100.0%;">
+                     <img class="transform transition duration-300 hover:scale-105 hover:shadow-2xl" src="//bellavitaluxury.co.in/cdn/shop/files/p4_0b267779-4c41-42e8-97b1-6e71f8d7557f.jpg?v=1713962842&amp;width=800" alt="" srcset="//bellavitaluxury.co.in/cdn/shop/files/p4_0b267779-4c41-42e8-97b1-6e71f8d7557f.jpg?v=1713962842&amp;width=300 300w, //bellavitaluxury.co.in/cdn/shop/files/p4_0b267779-4c41-42e8-97b1-6e71f8d7557f.jpg?v=1713962842&amp;width=400 400w, //bellavitaluxury.co.in/cdn/shop/files/p4_0b267779-4c41-42e8-97b1-6e71f8d7557f.jpg?v=1713962842&amp;width=500 500w, //bellavitaluxury.co.in/cdn/shop/files/p4_0b267779-4c41-42e8-97b1-6e71f8d7557f.jpg?v=1713962842&amp;width=600 600w, //bellavitaluxury.co.in/cdn/shop/files/p4_0b267779-4c41-42e8-97b1-6e71f8d7557f.jpg?v=1713962842&amp;width=750 750w, //bellavitaluxury.co.in/cdn/shop/files/p4_0b267779-4c41-42e8-97b1-6e71f8d7557f.jpg?v=1713962842&amp;width=800 800w" width="200" height="250" loading="lazy" fetchpriority="low" sizes="
+                      (min-width: 1200px) calc((1200px - 220px) * 1 /  5),
+                      (min-width: 990px) calc((100vw - 220px) * 1 / 5),
+                      (min-width: 750px) calc((100vw - 130px) * 1 / 2),
+                      calc((100vw - 45px) * 1 / 2)
+                      " is="lazy-image" class="multicolumn-card__image loaded">
+                   </div><a href="/collections/body-parfum" aria-label="Bella Vita Luxury" class="full-unstyled-link">&nbsp;</a></use-animate><div class="multicolumn-card__info"><p class="multicolumn-card__title h4"><a href="/collections/body-parfum" class="link">BODY DEOS</a></p></div></div>
+                      </li><li id="Slide-template--17464650596396__multicolumn_jWMJy7-5" class="multicolumn-list__item grid__item center block-column_3f4gbU">
+                   <div class="multicolumn-card"><use-animate data-animate="zoom-fade" class="media-wrapper multicolumn-card__image-wrapper multicolumn-card__image-wrapper--full-width global-corner-radius" animate="">
+                     <div class="image-animate media media--adapt img--hover-effect" style="--image-ratio-percent: 100.0%;">
+                       <img class="transform transition duration-300 hover:scale-105 hover:shadow-2xl" src="//bellavitaluxury.co.in/cdn/shop/files/Artboard_4_copy_05b3b2ed-5440-4463-b119-bedcd60ed5c1_1.jpg?v=1712657622&amp;width=800" alt="" srcset="//bellavitaluxury.co.in/cdn/shop/files/Artboard_4_copy_05b3b2ed-5440-4463-b119-bedcd60ed5c1_1.jpg?v=1712657622&amp;width=300 300w, //bellavitaluxury.co.in/cdn/shop/files/Artboard_4_copy_05b3b2ed-5440-4463-b119-bedcd60ed5c1_1.jpg?v=1712657622&amp;width=400 400w, //bellavitaluxury.co.in/cdn/shop/files/Artboard_4_copy_05b3b2ed-5440-4463-b119-bedcd60ed5c1_1.jpg?v=1712657622&amp;width=500 500w, //bellavitaluxury.co.in/cdn/shop/files/Artboard_4_copy_05b3b2ed-5440-4463-b119-bedcd60ed5c1_1.jpg?v=1712657622&amp;width=600 600w, //bellavitaluxury.co.in/cdn/shop/files/Artboard_4_copy_05b3b2ed-5440-4463-b119-bedcd60ed5c1_1.jpg?v=1712657622&amp;width=750 750w, //bellavitaluxury.co.in/cdn/shop/files/Artboard_4_copy_05b3b2ed-5440-4463-b119-bedcd60ed5c1_1.jpg?v=1712657622&amp;width=800 800w" width="200" height="250" loading="lazy" fetchpriority="low" sizes=" justify-center 
+                        (min-width: 1200px) calc((1200px - 220px) * 1 /  5),
+                        (min-width: 990px) calc((100vw - 220px) * 1 / 5),
+                        (min-width: 750px) calc((100vw - 130px) * 1 / 2),
+                        calc((100vw - 45px) * 1 / 2)
+                        " is="lazy-image" class="multicolumn-card__image loaded">
+                      </div><a href="/collections/all-gift-sets" aria-label="Bella Vita Luxury" class="full-unstyled-link">&nbsp;</a></use-animate><div class="multicolumn-card__info"><p class="multicolumn-card__title h4"><a href="/collections/all-gift-sets" class="link">GIFT SETS</a></p></div></div>
+                        </li></ul>
+           </slider-component>
+         </div>
+         </div>
+       </div>
+
+  
+         <div class="grid grid-cols-2 gap-7 max-w-full  items-center  p-6 shadow-lg rounded-2xl bg-blue-950">
+    
+    <!-- Left side (Perfume Thumbnails) -->
+    <div class="flex gap-3">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxRTO0VwJyKIOfPbd4fue1R5gnmulwfgA6w&s" 
+           alt="Hot Mess" 
+           class="cursor-pointer hover:scale-105 transition rounded-2xl"
+           onclick="showProduct('Hot Mess Woman Perfume', '₹749.00', '₹999.00', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxRTO0VwJyKIOfPbd4fue1R5gnmulwfgA6w&s')">
+      
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwMlhaIgX9U03EKltdtrqsWzaIMXCyMGl5Bw&s" 
+           alt="Ocean" 
+           class="cursor-pointer hover:scale-105 transition rounded-2xl"
+           onclick="showProduct('Ocean Man Perfume', '₹899.00', '₹1,199.00', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwMlhaIgX9U03EKltdtrqsWzaIMXCyMGl5Bw&s')">
+      
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2yHDUrt3TNcpajy-Ca59MaIEpExdWKTdc_w&s" 
+           alt="Blu" 
+           class="cursor-pointer hover:scale-105 transition rounded-2xl"
+           onclick="showProduct('BLU Man Perfume', '₹799.00', '₹1,099.00', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2yHDUrt3TNcpajy-Ca59MaIEpExdWKTdc_w&s')">
+    </div>
+
+    <!-- Right side (Dynamic Product Preview) -->
+    <div id="productPreview" class="text-center gap-6 max-w-md bg-white rounded-2xl pl-45">
+      <img id="previewImage" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxRTO0VwJyKIOfPbd4fue1R5gnmulwfgA6w&s" 
+           alt="Preview" class="mx-auto w-48 h-64 object-contain rounded-2xl ">
+      <h2 id="productName" class="text-xl font-bold mt-4">BLU Man Perfume</h2>
+      <div class="flex justify-center items-center gap-3 mt-2">
+        <span id="productPrice" class="text-lg font-semibold text-green-600">₹799.00</span>
+        <span id="productOldPrice" class="text-sm line-through text-gray-500">₹1,099.00</span>
+      </div>
+      <button class="mt-4 px-6 py-2 bg-black text-white rounded-lg hover:bg-gray-800">
+        ADD TO CART
+      </button>
+    </div>
+
+  </div>
+
+
+       <section class="w-full max-w-7xl mx-auto px-6 py-12">
+         <h2 class="text-3xl md:text-3xl font-bold text-center mb-10">CRAZY DEALS</h2>
+         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+           <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+            <img src="https://bellavitaluxury.co.in/cdn/shop/files/Offer-Mobile.jpg?v=1709106970&width=800" 
+             alt="" 
+             class="w-full h-85 object-cover">
+             <div class="p-4 text-center">
+              <h3 class="text-lg font-semibold text-gray-800 mt-2">ULTIMATE PERFUME BOX</h3>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+             <img src="https://bellavitaluxury.co.in/cdn/shop/files/1-1_5.jpg?v=1718008068" 
+             alt="" 
+             class="w-full h-85 object-cover">
+             <div class="p-4 text-center">
+               <h3 class="text-lg font-semibold text-gray-800 mt-2">HELLO SUMMER COMBO</h3>
+             </div>
+          </div>
+         <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition duration-300">
+            <img src="https://bellavitaorganic.com/cdn/shop/files/678-548-01_69ed5841-67fb-420d-a671-e48ce7508e78.jpg?v=1752841390&width=800" 
+             alt="" 
+             class="w-full h-85 object-cover">
+            <div class="p-4 text-center">
+              <h3 class="text-lg font-semibold text-gray-800 mt-2">PERFECT JODI</h3>
+            </div>
+          </div>
+         </div>
+       </section>
+
+    <footer class="w-full bg-gray-900 px-4 text-white p-10 mt-10 flex flex-col md:flex-row flex-wrap justify-between md:px-12">
+        <div>
+            <h2 class="font-bold text-xl mt-4">BESTSELLERS</h2>
+            <div class="w-36 h-1 border-b-2 border-y-amber-400 rounded-2xl my-1"></div>
+            <div>
+                <p>Crazy Deals</p>
+                <p>Shop All</p>
+                <p>Fragrances</p>
+                <p>Bath & Body</p>
+                <p>Little Luxuries</p>
+                <p>Gifting</p>
+            </div>
+        </div>
+        <div>
+          <h2 class="font-bold text xl mt-4">SUPPORT</h2>
+          <div class="w-36 h-1 border-b-2 border-y-amber-400 rounded-2xl my-1">
+            <div>
+              <p>Privacy Policy</p>
+              <p>Shipping Policy</p>
+              <p>Refund & return Policy </p>
+              <p>Terms & Conditions</p>
+            </div> 
+          </div>
+        </div>
+        
+        <div>
+            <h2 class="font-bold text-xl mt-4">INFORMATION</h2>
+            <div class="w-36 h-1 border-b-2 border-y-amber-400 rounded-2xl my-1"></div>
+            <div>
+                <p>Blogs</p>
+                <p>About Us</p>
+                <p>Contact Us</p>
+            </div>
+        </div>
+        <div>
+            <h2 class="font-bold text-xl mt-4 text-center">CONTACT US</h2>
+            <div class="w-80 h-1 border-b-2 border-y-amber-400 rounded-2xl my-1"></div>
+            <div>
+                <p>Office Location: Plot no.</p> 
+                  <P>417, Udyog Vihar Phase</P>
+                  <P>III, Gurgaon, Haryana,</P>
+                  <P>India</P>
+                 
+                  <P>Contact Us on WhatsApp</P>
+
+                  <P>+91-7321899585</P>
+
+                  <P>Timing: 10:00 AM to 7:00 PM, Monday to Sunday</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+<script>
+  const images = [
+     
+    "https://bellavitaluxury.co.in/cdn/shop/files/1920-720_8af70e11-34be-4c94-b987-2299d747a5ee.jpg?v=1739253653&width=1920",
+    "https://bellavitaluxury.co.in/cdn/shop/files/new_launch_banner_gourmet_collection.webp?v=1744809815&width=1920",
+    "https://bellavitaluxury.co.in/cdn/shop/files/1920-720_1_67edd070-2a33-4e26-ba74-30fe2654da3e.webp?v=1756727465&width=1920",
+    "https://bellavitaluxury.co.in/cdn/shop/files/1920-720_a261a6f1-ba16-4b2d-bc48-cce8bdc19f1d.webp?v=1752068724&width=1920"
+  ];
+  let current = 0;
+  function showImage(idx) {
+    document.getElementById('carousel-image').src = images[idx];
+  }
+  function prevImage() {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+  }
+  function nextImage() {
+    current = (current + 1) % images.length;
+    showImage(current);
+  }
+  function showProduct(name, price, oldPrice, imageUrl) {
+      document.getElementById("previewImage").src = imageUrl;
+      document.getElementById("productName").textContent = name;
+      document.getElementById("productPrice").textContent = price;
+      document.getElementById("productOldPrice").textContent = oldPrice;
+    }
+</script>
+
+</html>
